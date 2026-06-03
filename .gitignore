@@ -1,0 +1,29 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Local environment files
+.env
+.env.*
+
+# Dependency and build artifacts, if tooling is added later
+node_modules/
+dist/
+build/
+coverage/
+
+# Python cache files, if scripts are added later
+__pycache__/
+*.py[cod]
+.pytest_cache/
